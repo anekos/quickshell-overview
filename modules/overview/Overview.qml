@@ -165,5 +165,8 @@ Scope {
         function open() {
             GlobalStates.overviewOpen = true;
         }
+        function opening(): bool {
+            return GlobalStates.overviewOpen
+        }
     }
 }
