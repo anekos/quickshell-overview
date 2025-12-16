@@ -135,7 +135,8 @@ Scope {
                 id: columnLayout
                 visible: GlobalStates.overviewOpen
                 anchors {
-                    horizontalCenter: parent.horizontalCenter
+                    // horizontalCenter: parent.horizontalCenter
+                    verticalCenter: parent.verticalCenter
                     top: parent.top
                     topMargin: 100
                 }
